@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="asset/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg ">
+    <div class="container-fluid">
+      <h1><a class="navbar-brand text-b text-light p-5 fs-3" href="#">LOGO</a></h1>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav ">
+          <li class="nav-item ">
+            <a class="nav-link text-light fs-5 p-3" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light fs-5 p-3" href="#">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light fs-5 p-3" href="#">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-light fs-5 p-3" href="#">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- section1 -->
+  <!-- HERO SECTION -->
+  <section class="hero-section position-relative">
+    <img src="asset/resource/section1/12375 1.webp" class="hero-img" alt="Room Image">
+
+    <div class="hero-content container text-white">
+      <h1 class="fw-bold display-5">Find Your Perfect Room<br>in Seconds</h1>
+      <p class="mt-3 mb-4">Seamless room booking for work, travel, or stay—<br>anywhere, anytime.</p>
+    </div>
+
+    <!-- SEARCH BAR CARD -->
+    <div class="search-card container">
+      <div class="card shadow-lg p-4 rounded-4">
+        <div class="row g-3">
+
+          <!-- Check In -->
+          <div class="col-md-4 col-12">
+            <label class="form-label fw-semibold">Check In</label>
+            <input type="date" class="form-control rounded-3">
+          </div>
+
+          <!-- Check Out -->
+          <div class="col-md-4 col-12">
+            <label class="form-label fw-semibold">Check Out</label>
+            <input type="date" class="form-control rounded-3">
+          </div>
+
+          <!-- Guests -->
+          <div class="col-md-4 col-12">
+            <label class="form-label fw-semibold">Guest & Rooms</label>
+            <select class="form-select rounded-3">
+              <option>2 Adult / 1 Child / 1 Room</option>
+              <option>1 Adult / 1 Room</option>
+              <option>2 Adults / 1 Room</option>
+              <option>3 Adults / 2 Rooms</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-4">
+          <button class="btn btn-primary px-5 py-2 rounded-pill">Search</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section py-5 mt-5">
+    <div class="container">
+      <div class="row align-items-center">
+
+
+        <div class="col-lg-6 mb-4">
+          <img src="asset/resource/about/Group 33918 (1).png" class="img-fluid rounded-4  mb-3 bg-none"
+            style="max-width: 90%;">
+
+        </div>
+
+
+        <div class="col-lg-6">
+          <span class="badge bg-light text-primary mb-3 px-3 py-2 rounded-pill">ABOUT US</span>
+          <h2 class="fw-bold">Your Trusted Partner in Comfortable & <span class="text-primary">Convenient Stays</span>
+          </h2>
+
+          <p class="mt-3 mb-4">
+            We are a digital-first room booking platform dedicated to making
+            your travel and work stay smoother. From cozy homestays to
+            corporate rooms, we connect you with verified hosts across cities
+            with real-time availability and add-on amenities.
+          </p>
+
+          <button class="btn btn-outline-primary px-4 py-2 rounded-pill">Read more</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FACILITIES SECTION -->
+  <section class="facilities-section py-5" style="background:#0A57C8;">
+    <div class="container">
+
+
+      <div class="text-center mb-5">
+        <button class="btn-facilities btn-light rounded-pill px-4 py-1 mb-2">FACILITIES</button>
+        <h2 class="text-white fw-bold">
+          Services Designed for Comfort <br> and Control
+        </h2>
+      </div>
+
+      <div class="row g-4">
+
+
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="facility-card p-4 bg-white rounded-4 h-100 shadow-sm d-flex justify-content-between">
+            <div>
+              <h5 class="fw-bold">Room Booking</h5>
+              <p class="text-muted small mb-0">
+                Real-time availability across budget to premium rooms.
+              </p>
+            </div>
+            <img src="asset/resource/facilities/hostel_5698066 1.png" class="facility-icon" alt="">
+          </div>
+        </div>
+
+
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="facility-card p-4 bg-white rounded-4 h-100 shadow-sm d-flex justify-content-between">
+            <div>
+              <h5 class="fw-bold">High-Speed WiFi</h5>
+              <p class="text-muted small mb-0">
+                Stay connected with seamless internet services.
+              </p>
+            </div>
+            <img src="asset/resource/facilities/image 8.png" class="facility-icon" alt="">
+          </div>
+        </div>
+
+
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="facility-card p-4 bg-white rounded-4 h-100 shadow-sm d-flex justify-content-between">
+            <div>
+              <h5 class="fw-bold">Air Conditioning</h5>
+              <p class="text-muted small mb-0">
+                All rooms equipped with powerful air conditioning.
+              </p>
+            </div>
+            <img src="asset/resource/facilities/image 9.png" class="facility-icon" alt="">
+          </div>
+        </div>
+
+
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="facility-card p-4 bg-white rounded-4 h-100 shadow-sm d-flex justify-content-between">
+            <div>
+              <h5 class="fw-bold">Power Backup</h5>
+              <p class="text-muted small mb-0">
+                No more blackouts—24/7 uninterrupted power.
+              </p>
+            </div>
+            <img src="asset/resource/facilities/image 10.png" class="facility-icon" alt="">
+          </div>
+        </div>
+
+
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="facility-card p-4 bg-white rounded-4 h-100 shadow-sm d-flex justify-content-between">
+            <div>
+              <h5 class="fw-bold">Smart Key Access</h5>
+              <p class="text-muted small mb-0">
+                Digital key insertion system for enhanced safety.
+              </p>
+            </div>
+            <img src="asset/resource/facilities/image 11.png" class="facility-icon" alt="">
+          </div>
+        </div>
+
+
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="facility-card p-4 bg-white rounded-4 h-100 shadow-sm d-flex justify-content-between">
+            <div>
+              <h5 class="fw-bold">Hot Water Facility</h5>
+              <p class="text-muted small mb-0">
+                Instant hot showers to start your day right.
+              </p>
+            </div>
+            <img src="asset/resource/facilities/image 12.png" class="facility-icon" alt="">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- places -->
+  <section class="popular-section py-5">
+
+    <div class="container text-center">
+      <span class="badge text-primary px-3 py-2 rounded-pill mb-2">
+        POPULAR PLACES
+      </span>
+
+      <h2 class="fw-bold mb-4">Discover more popular places here.</h2>
+
+
+      <div class="row g-4">
+
+
+        <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+          <div class="place-card">
+            <img src="asset/resource/places/image (5).png" class="img-fluid rounded-4" alt="">
+            <p class="place-name fs-4">munnar</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+          <div class="place-card">
+            <img src="asset/resource/places/image (6).png" class="img-fluid rounded-4" alt="">
+            <p class="place-name fs-4">Kanthalloor</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+          <div class="place-card">
+            <img src="asset/resource/places/image (7).png" class="img-fluid rounded-4" alt="">
+            <p class="place-name fs-4">Valparai</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+          <div class="place-card">
+            <img src="asset/resource/places/image (8).png" class="img-fluid rounded-4" alt="">
+            <p class="place-name fs-4">Kodaikanal</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+          <div class="place-card">
+            <img src="asset/resource/places/image (9).png" class="img-fluid rounded-4" alt="">
+            <p class="place-name fs-4">Marayoor</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+          <div class="place-card">
+            <img src="asset/resource/places/image (10).png" class="img-fluid rounded-4" alt="">
+            <p class="place-name fs-4">Amaravathi Dam</p>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+          <div class="place-card">
+            <img src="asset/resource/places/image (11).png" class="img-fluid rounded-4" alt="">
+            <p class="place-name fs-4">Thirumoorthy hills</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+          <div class="place-card">
+            <img src="asset/resource/places/image (12).png" class="img-fluid rounded-4" alt="">
+            <p class="place-name fs-4">Chinnar Wildlife</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+          <div class="place-card">
+            <img src="asset/resource/places/image (13).png" class="img-fluid rounded-4" alt="">
+            <p class="place-name fs-4">Thoovanam waterfalls</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+          <div class="place-card">
+            <img src="asset/resource/places/image (14).png" class="img-fluid rounded-4" alt="">
+            <p class="place-name fs-4">Topslip parambikulam</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+          <div class="place-card">
+            <img src="asset/resource/places/image (15).png" class="img-fluid rounded-4" alt="">
+            <p class="place-name fs-4">Palani</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-5 text-center">
+        <img src="asset/resource/places/Group 33919.png" width="250" alt="">
+        <p class="text-primary fw-semibold mt-2">Nearest Location</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- choose -->
+  <section class="choose-section py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+
+
+        <div class="choose-image col-lg-6 col-12">
+          <img src="asset/resource/choose/Frame 1000003721.png" class="img-fluid rounded-4 w-100">
+        </div>
+
+
+        <div class="col-lg-6 col-12">
+          <div class="choose-title mb-4">
+            <h2 class="fw-bold">Why <span class="text-primary">Choose Us?</span></h2>
+            <p class="text-muted">
+              We don’t just offer rooms — we deliver peace of<br>
+              mind with every booking.
+            </p>
+          </div>
+
+
+          <div class="row g-3">
+
+
+            <div class="col-md-6 col-12">
+              <div class="choose-card p-4 bg-white rounded-4 shadow-sm h-100">
+                <h5 class="fw-bold">✅ Verified Hosts</h5>
+                <p class="text-muted small mb-0">
+                  All listings are manually verified for quality and safety.
+                </p>
+              </div>
+            </div>
+
+
+            <div class="col-md-6 col-12">
+              <div class="choose-card p-4 bg-white rounded-4 shadow-sm h-100">
+                <h5 class="fw-bold">📞 24/7 Support</h5>
+                <p class="text-muted small mb-0">
+                  Our team is always here to help, day or night.
+                </p>
+              </div>
+            </div>
+
+
+            <div class="col-md-6 col-12">
+              <div class="choose-card p-4 bg-white rounded-4 shadow-sm h-100">
+                <h5 class="fw-bold">🌐 Multi-Device Access</h5>
+                <p class="text-muted small mb-0">
+                  Book and manage your stays across mobile, tablet, or desktop.
+                </p>
+              </div>
+            </div>
+
+
+            <div class="col-md-6 col-12">
+              <div class="choose-card p-4 bg-white rounded-4 shadow-sm h-100">
+                <h5 class="fw-bold">💸 Transparent Pricing</h5>
+                <p class="text-muted small mb-0">
+                  No hidden fees. What you see is what you pay.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- experience -->
+  <section class="experience">
+    <div class="container">
+      <div class="experience-title text-center">
+        <button class="btn-experience mt-5 rounded-pill p-2 px-4">LUXURY EXPERIENCE</button>
+        <h2 class="suites mt-2">Rooms & Suites</h2>
+      </div>
+
+      <div class="container py-5">
+        <div class="row justify-content-center">
+          <div class="col-lg-4 col-md-6 col-12">
+
+            <div class="room-card position-relative text-center p-3">
+
+              <div class="room-title-box">
+                Standard Room
+              </div>
+
+              <img src="asset/resource/experience/Rectangle 10391.png" alt="Room" class="room-img mt-4">
+
+              <div class="btn-view mt-3 mb-2">
+                <button class="btn btn-primary px-4 py-2 rounded-pill fw-semibold">
+                  View
+                </button>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-4 col-md-6 col-12">
+
+            <div class="room-card position-relative text-center p-3">
+
+              <div class="room-title-box">
+                Delux Room
+              </div>
+
+              <img src="asset/resource/experience/Rectangle 10392.png" alt="Room" class="room-img mt-4">
+
+              <div class="btn-view mt-3 mb-2">
+                <button class="btn btn-primary px-4 py-2 rounded-pill fw-semibold">
+                  View
+                </button>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-4 col-md-6 col-12">
+
+            <div class="room-card position-relative text-center p-3">
+
+              <div class="room-title-box">
+                Excutive Suite
+              </div>
+
+              <img src="asset/resource/experience/Rectangle 10393.png" alt="Room" class="room-img mt-4">
+
+              <div class="btn-view mt-3 mb-2">
+                <button class="btn btn-primary px-4 py-2 rounded-pill fw-semibold">
+                  View
+                </button>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- testminol -->
+  <section class="Testimonials bg-light">
+    <div class="container">
+      <div class="Testimonials-title">
+        <button class="btn-Testimonials mt-5 rounded-pill p-2 px-4">Testimonials</button>
+        <h2 class="members mt-2 fw-bold">What Our <span> Happy Members Say</span></h2>
+      </div>
+
+      <div class="row mt-5">
+        <div class="col-12 col-md-6 col-lg-3">
+        <div class="test-card  p-4  rounded-4">
+          <div class="test-content">
+            <p>I met my life partner within just two weeks of signing up. The platform felt safe and the matches were
+              genuine. Truly grateful!"</p>
+            <div class="mt-5" style="display: flex;justify-content:space-between ;align-items:center ;">
+
+              <div><img src="asset/resource/test/Rectangle 4192.png" alt="" class="mt-2">
+              </div>
+              <div class="fw-bold">
+                <p >Ankit</p>
+                <img src="asset/resource/star/Frame 2087326005.png" alt="">
+              </div>
+            </div>
+
+
+
+          </div>
+
+        </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+        <div class="test-card p-4  rounded-4">
+          <div class="test-content">
+            <p>I loved the privacy and the user-friendly interface. It made searching easy and meaningful. Thank you for
+              helping us find each othe</p>
+           <div class="mt-5" style="display: flex;justify-content:space-between ;align-items:center ;">
+
+              <div><img src="asset/resource/test/Rectangle 4194.png" alt="" class="mt-2">
+              </div>
+              <div class="fw-bold">
+                <p >Siddharth</p>
+                <img src="asset/resource/star/Frame 2087326005.png" alt="">
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+        </div>
+
+         <div class="col-12 col-md-6 col-lg-3">
+        <div class="test-card p-4  rounded-4">
+          <div class="test-content">
+            <p>We matched through the app and clicked instantly. The verification process gave us peace of mind. Now,
+              we’re planning our wedding</p>
+             <div class="mt-5" style="display: flex;justify-content:space-between ;align-items:center ;">
+
+              <div><img src="asset/resource/test/Rectangle 4197.png" alt="" class="mt-2">
+              </div>
+              <div class="fw-bold">
+                <p >Harish</p>
+                <img src="asset/resource/star/Frame 2087326005.png" alt="">
+              </div>
+            </div>
+          </div>
+
+        </div>
+        </div>
+        
+        <div class="col-12 col-md-6 col-lg-3">
+        <div class="test-card  p-4  rounded-4">
+          <div class="test-content">
+            <p>I met my life partner within just two weeks of signing up. The platform felt safe and the matches were
+              genuine. Truly grateful!"</p>
+            <div class="mt-5" style="display: flex;justify-content:space-between ;align-items:center ;">
+
+              <div><img src="asset/resource/test/Rectangle 4198.png" alt="" class="mt-2">
+              </div>
+              <div class="fw-bold">
+                <p >Ankit</p>
+                <img src="asset/resource/star/Frame 2087326005.png" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+      </section>
+
+      <!-- footer -->
+
+     <footer class="footer" >
+    <div class="container-fluid    ">
+        <div class="row gy-5 justify-content-center  ">
+
+      
+       <!-- leftside -->
+         <div id="footer-logo"  class="col-12 col-md-6  text-center text-sm-start  d-flex flex-column" >
+            <div class="mx-5">
+                    <div class="col-12 d-flex gap-3 justify-content-sm-center justify-content-md-start   text-light text-md-start" style=" margin-top:30px;">
+                        <img src="logo/g4712 (1).png" alt="tech_world" class="text-center img-fluid "
+                        style="max-height:40px;">
+                        <h4 class=" fw-bold  fs-3 ">Tech World</h4>
+                        
+                    </div>
+                    <p class=" footer-parah  text-center text-sm-center text-light text-md-start mt-5">
+                       Lörem ipsum od ohet dilogi. Bell trabel, samuligt, ohöbel<br> utom diska. Jinesade bel när feras redorade i belogi. FAR <br> paratyp i muvåning, och pesask vyfisat. Viktiga poddradio <br> har un mad och inde. 
+                    </p>
+                    <div class="d-flex justify-content-sm-center justify-content-md-start mt-5 fs-2">
+                        <a href="#" class="text-decoration-none  text-light mx-1 text-sm-center " ><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="text-decoration-none  text-light mx-1 text-sm-center" ><i class="fa-brands fa-twitter"    ></i></a>
+                        <a href="#" class="text-decoration-none  text-light mx-1 text-sm-center" ><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="text-decoration-none  text-light mx-1 text-sm-center" ><i class="fa-brands fa-instagram"  ></i></a>
+
+                    </div>
+                    </div>
+    </div>
+    
+    
+    
+    <!-- rightside -->
+     <div id="footer-right" class="col-12 col-md-6 d-flex flex-nowrap   row-cols-lg-1 " >
+        <div class="row gy-4  justify-content-sm-center text-sm-center">
+            <div class="col-12 col-sm-4 text-center text-sm-start mt-5  text-md-start">
+            <h5 class="text-light fw-bold mb-3 fs-4">Pages</h5>
+            <ul class="list-unstyled d-flex flex-column gap-2">
+                <li><a href="#"  class="text-decoration-none text-light">Home it work</a></li>
+                <li><a href="#"  class="text-decoration-none text-light">Pricing</a></li>
+                <li><a href="#"  class="text-decoration-none text-light">Blog</a></li>
+                <li><a href="#"  class="text-decoration-none text-light">Demo</a></li>
+            </ul>
+            </div>
+
+              <div class="col-12 col-sm-4 text-center text-sm-start  mt-5 text-md-start">
+            <h5 class="text-light fw-bold mb-3 fs-4">Service</h5>
+            <ul  class="list-unstyled d-flex flex-column gap-2">
+                <li><a href="#" class="text-decoration-none text-light">Shopify</a></li>
+                <li><a href="#" class="text-decoration-none text-light">WordPress</a></li>
+                <li><a href="#" class="text-decoration-none text-light">UI/UX Design</a></li>
+            </ul>
+
+        </div>
+
+        <div class="col-12 col-sm-4 text-center text-sm-start mt-5 text-md-start ">
+            <h5 class="text-light fw-bold mb-3 fs-5 my-2">Contect Us</h5>
+            <ul class="list-unstyled d-flex flex-column gap-2">
+                <li><a href="#"  class="text-decoration-none text-light gap-3"><i class="fa-solid fa-phone"></i>(406) 555-0120</a></li>
+                <li><a href="#"  class="text-decoration-none text-light gap-3"><i class="fa-solid fa-envelope"></i>mangcoding123@gmail.com</a></li>
+                <li><a href="#"  class="text-decoration-none text-light gap-3"><i class="fa-solid fa-location-dot"></i>2972 Westheimer Rd. Santa Ana, Illinois 85486 </a></li>
+                
+            </ul>
+
+        </div>
+
+        </div>
+
+      
+
+     </div>
+       </div>
+      
+     </div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+      <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"
+        integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+"
+        crossorigin="anonymous"></script>
+</body>
+
+</body>
+
+</html>

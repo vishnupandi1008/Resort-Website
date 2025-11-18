@@ -1,0 +1,268 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    overflow-x: hidden;
+    width: 100vw;
+    height: auto;
+}
+.navbar{
+    background-color: #0B6FF4;
+    color: #ffffff;
+}
+  /* HERO SECTION DESIGN */
+  .hero-section {
+    height: 500px;
+    position: relative;
+  }
+
+  .hero-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+
+  }
+
+  .hero-content {
+    position: absolute;
+    top: 25%;
+    left: 5%;
+  }
+
+  .search-card {
+    position: absolute;
+    bottom: -70px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 960px;
+  }
+
+  @media(max-width: 768px) {
+    .hero-section { height: 550px; }
+    .hero-img { height: 550px; }
+    .search-card { bottom: -100px; }
+  }
+
+
+
+
+.heading h1,
+.heading p {
+  color: #fff;
+  align-items: start;
+  justify-items: start;
+}
+
+@media (max-width: 768px) {
+  .section-1-img {
+    height: 60vh;
+  }
+  .heading h1 {
+    font-size: 1.8rem;
+  }
+  .heading p {
+    font-size: 1rem;
+  }
+}
+
+
+/* form */
+.booking-box {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 1100px;
+    
+    }
+
+    .booking-box input,
+    .booking-box select {
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      padding: 10px;
+      width: 100%;
+    }
+
+    .btn-search{
+        background-color: #0B6FF4;
+        color: #ffffff;
+        border-radius: 10px;
+    }
+
+    .btn-search:hover {
+      background-color: #0056b3;
+    }
+
+    @media (max-width: 768px) {
+      .booking-box {
+        padding: 15px;
+      }
+      .btn-search {
+        margin-top: 10px;
+      }
+    } */
+   
+    /* facilities */
+
+  .facility-card {
+    transition: all .3s ease;
+  }
+  .btn-facilities{
+    background-color: #ffffff;
+    color: #0B6FF4;
+    border: 1px solid #0B6FF4;
+
+  }
+  .facility-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }
+  .facility-icon {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+  }
+
+  /* places */
+  .place-card {
+    position: relative;
+    cursor: pointer;
+  }
+
+  .place-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 18px;
+  }
+
+  .place-name {
+    position: absolute;
+    bottom: 12px;
+    left: 15px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 16px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  }
+  .badge{
+    background-color: #E7F1FE;
+  }
+
+  /* .place-active img {
+    border: 3px solid #007bff;
+  } */
+
+  .place-card:hover img {
+    transform: scale(1.02);
+    transition: .3s ease;
+     border: 3px solid #007bff;
+  }
+
+  /* choose us */
+  .choose-section{
+    background-color: #E7F1FE;
+  }
+  .choose-title>span{
+     color: #0B6FF4;
+  }
+  .choose-image{
+    max-width: 50px;
+  }
+
+  /*experience */
+ 
+  .room-card{
+            border-radius: 20px;
+            overflow: hidden;
+           
+        }
+        .btn-experience{
+           background-color: #E7F1FE;
+    color: #0B6FF4;
+    border: 1px  solid #E7F1FE;
+
+        }
+
+        .room-title-box{
+            background: #fff;
+            padding: 10px 20px;
+            border-radius: 0 0 25px 25px;
+            margin-top: 20px;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            font-weight: 700;
+            font-size: 1.3rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .room-img{
+            border-radius: 20px 20px 0 0;
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Testimonials */
+        .Testimonials{
+          border-color: #F2F2F2;
+         
+        }
+        .test-card{
+          background-color: #ffffff;
+        }
+        .btn-Testimonials{
+          color: #0B6FF4;
+          background-color: #E7F1FE;
+          border: 1px  solid #E7F1FE;
+        }
+        .members>span{
+          color: #0B6FF4;
+        }
+        .test-card{
+          background-color: #ffffff;
+          border: 1px solid #0056b3;
+        }
+
+        /* footer */
+
+         @media (max-width:567px){
+       #footer-logo{
+        margin-top: 100px;
+       }
+  }
+  @media (max-width:768px){
+    #footer-right{
+      text-align: center;
+    }
+  }
+  .footer{
+    width: 100%;
+   
+    background-color: #052F66;
+    margin-top: 150px;
+  }
+  .footer-section{
+    width: 100%;
+  }
+  .footer-parah{
+    font-size: 14px;
+  }
+  
+  
+  #logo>img{
+    margin-left: -320px;
+  }
+       
+        
+
+
+
+
+
+
+
